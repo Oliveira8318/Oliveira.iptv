@@ -1,0 +1,51 @@
+[01-Jun-2024 16:14:58 UTC] PHP Warning:  unlink(banners/): Is a directory in /home/studioli/public_html/p/testes/ibopro7_temas_novo/banners.php on line 70
+[01-Jun-2024 16:24:05 UTC] PHP Warning:  unlink(banners/): Is a directory in /home/studioli/public_html/p/testes/ibopro7_temas_novo/banners.php on line 65
+[01-Jun-2024 16:48:29 UTC] PHP Warning:  unlink(banners/): Is a directory in /home/studioli/public_html/p/testes/ibopro7_temas_novo/banners.php on line 65
+[01-Jun-2024 15:40:32 America/Sao_Paulo] PHP Warning:  SQLite3::exec(): The SQLite3 object has not been correctly initialised in /home/studioli/public_html/p/testes/ibopro7_temas_novo/index.php on line 132
+[02-Jun-2024 05:16:48 UTC] PHP Warning:  SQLite3::exec(): database is locked in /home/studioli/public_html/p/testes/ibopro7_temas_novo/teste.php on line 22
+[02-Jun-2024 05:17:31 UTC] PHP Warning:  SQLite3::exec(): database is locked in /home/studioli/public_html/p/testes/ibopro7_temas_novo/teste.php on line 22
+[02-Jun-2024 20:44:23 UTC] PHP Warning:  SQLite3::exec(): database is locked in /home/studioli/public_html/p/testes/ibopro7_temas_novo/teste.php on line 22
+[02-Jun-2024 20:45:36 UTC] PHP Warning:  SQLite3::exec(): database is locked in /home/studioli/public_html/p/testes/ibopro7_temas_novo/teste.php on line 22
+[02-Jun-2024 20:45:52 UTC] PHP Warning:  SQLite3::exec(): database is locked in /home/studioli/public_html/p/testes/ibopro7_temas_novo/teste.php on line 22
+[02-Jun-2024 22:54:25 UTC] PHP Warning:  include(includes/header.php): failed to open stream: No such file or directory in /home/studioli/public_html/p/testes/ibopro7_temas_novo/home.php on line 2
+[02-Jun-2024 22:54:25 UTC] PHP Warning:  include(includes/header.php): failed to open stream: No such file or directory in /home/studioli/public_html/p/testes/ibopro7_temas_novo/home.php on line 2
+[02-Jun-2024 22:54:25 UTC] PHP Warning:  include(): Failed opening 'includes/header.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/studioli/public_html/p/testes/ibopro7_temas_novo/home.php on line 2
+[02-Jun-2024 22:54:25 UTC] PHP Warning:  SQLite3::query(): Unable to prepare statement: 1, no such table: users in /home/studioli/public_html/p/testes/ibopro7_temas_novo/home.php on line 21
+[02-Jun-2024 22:54:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetchArray() on bool in /home/studioli/public_html/p/testes/ibopro7_temas_novo/home.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/studioli/public_html/p/testes/ibopro7_temas_novo/home.php on line 22
+[02-Jun-2024 22:54:56 UTC] PHP Warning:  SQLite3::query(): Unable to prepare statement: 1, no such table: users in /home/studioli/public_html/p/testes/ibopro7_temas_novo/home.php on line 21
+[02-Jun-2024 22:54:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetchArray() on bool in /home/studioli/public_html/p/testes/ibopro7_temas_novo/home.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/studioli/public_html/p/testes/ibopro7_temas_novo/home.php on line 22
+[02-Jun-2024 22:57:19 UTC] PHP Warning:  SQLite3::query(): Unable to prepare statement: 1, no such table: users in /home/studioli/public_html/p/testes/ibopro7_temas_novo/home.php on line 23
+[02-Jun-2024 22:57:19 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetchArray() on bool in /home/studioli/public_html/p/testes/ibopro7_temas_novo/home.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/studioli/public_html/p/testes/ibopro7_temas_novo/home.php on line 24
+[03-Jun-2024 01:07:24 UTC] PHP Warning:  SQLite3::prepare(): Unable to prepare statement: 1, no such column: date_added in /home/studioli/public_html/p/testes/ibopro7_temas_novo/dashboard.php on line 12
+[03-Jun-2024 01:07:24 UTC] PHP Fatal error:  Uncaught Error: Call to a member function bindValue() on bool in /home/studioli/public_html/p/testes/ibopro7_temas_novo/dashboard.php:13
+Stack trace:
+#0 /home/studioli/public_html/p/testes/ibopro7_temas_novo/dashboard.php(44): get_count_last_month(Object(SQLite3), 0)
+#1 {main}
+  thrown in /home/studioli/public_html/p/testes/ibopro7_temas_novo/dashboard.php on line 13
+[16-Jun-2024 22:50:48 UTC] PHP Warning:  include(./includes.header.php): failed to open stream: No such file or directory in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 165
+[16-Jun-2024 22:50:48 UTC] PHP Warning:  include(./includes.header.php): failed to open stream: No such file or directory in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 165
+[16-Jun-2024 22:50:48 UTC] PHP Warning:  include(): Failed opening './includes.header.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 165
+[16-Jun-2024 22:50:48 UTC] PHP Warning:  include(./includes.footer.php): failed to open stream: No such file or directory in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 249
+[16-Jun-2024 22:50:48 UTC] PHP Warning:  include(./includes.footer.php): failed to open stream: No such file or directory in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 249
+[16-Jun-2024 22:50:48 UTC] PHP Warning:  include(): Failed opening './includes.footer.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 249
+[16-Jun-2024 22:53:51 UTC] PHP Warning:  include(./includes.header.php): failed to open stream: No such file or directory in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 165
+[16-Jun-2024 22:53:51 UTC] PHP Warning:  include(./includes.header.php): failed to open stream: No such file or directory in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 165
+[16-Jun-2024 22:53:51 UTC] PHP Warning:  include(): Failed opening './includes.header.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 165
+[16-Jun-2024 22:53:51 UTC] PHP Warning:  include(./includes.footer.php): failed to open stream: No such file or directory in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 249
+[16-Jun-2024 22:53:51 UTC] PHP Warning:  include(./includes.footer.php): failed to open stream: No such file or directory in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 249
+[16-Jun-2024 22:53:51 UTC] PHP Warning:  include(): Failed opening './includes.footer.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 249
+[16-Jun-2024 22:53:53 UTC] PHP Warning:  include(./includes.header.php): failed to open stream: No such file or directory in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 165
+[16-Jun-2024 22:53:53 UTC] PHP Warning:  include(./includes.header.php): failed to open stream: No such file or directory in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 165
+[16-Jun-2024 22:53:53 UTC] PHP Warning:  include(): Failed opening './includes.header.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 165
+[16-Jun-2024 22:53:53 UTC] PHP Warning:  include(./includes.footer.php): failed to open stream: No such file or directory in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 249
+[16-Jun-2024 22:53:53 UTC] PHP Warning:  include(./includes.footer.php): failed to open stream: No such file or directory in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 249
+[16-Jun-2024 22:53:53 UTC] PHP Warning:  include(): Failed opening './includes.footer.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/studioli/public_html/ibopro/universalhdibop/revendas.php on line 249
